@@ -1,0 +1,22 @@
+{
+  "name": "crm-integration-template",
+  "version": "1.0.0",
+  "description": "Template to use for integrating Qminder with any CRM",
+  "main": "src/app.ts",
+  "scripts": {
+    "build": "tsc -p .",
+    "start": "yarn build && tsx src/app.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "5.7.3"
+  },
+  "author": "Qminder <support@qminder.com> (https://www.qminder.com)",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "graphql": "^16.12.0",
+    "graphql-tag": "^2.12.6",
+    "qminder-api": "^15.1.1",
+    "rxjs": "^7.8.2"
+  }
+}
